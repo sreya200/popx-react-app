@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  width: 375px;
+  height: 812px;
+  background: #f7f8f9;
+  padding: 30px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.bottom-content {
+  width: 100%;
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #777;
+  line-height: 25px;
+  margin-bottom: 25px;
+}
+
+button {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.create-btn {
+  background: #6c25ff;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.login-btn {
+  background: #cebafb;
+  color: black;
+}
